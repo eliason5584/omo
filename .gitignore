@@ -1,0 +1,22 @@
+# Python cache only
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache (but keep models)
+.cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
